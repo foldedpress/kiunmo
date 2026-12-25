@@ -1,4 +1,4 @@
-# 기운모꼴 Kiunmo 1.000
+# 기운모꼴 Kiunmo 1.001
 
 ![기운모꼴](images/og.png)
 
@@ -12,15 +12,22 @@
 
 [Kiunmo.zip](https://github.com/foldedpress/kiunmo/releases/latest/download/Kiunmo.zip): OTF, 웹용 WOFF2, 라이선스 전문
 
-1.000은 0.600을 처음 공개한 뒤 획 굵기를 고르게 맞추고(0.700) 이어 세 차례(0.800, 0.900, 1.000) 더 고친 판입니다. 그래도 지금까지는 맥의 크롬 브라우저에서만 확인했습니다. 종이에 찍어 보거나 인디자인, 일러스트레이터, 윈도에서 써 보지는 못했습니다.
+맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
 
-## 1.000에서 바뀐 내용
+## 1.001에서 바뀐 내용
 
-- 받침 없는 ㅗ, ㅛ, ㅡ의 보를 두 줄로 했고, 두꺼운 밑보를 ㅜ, ㅠ까지 넓혔습니다.
-- 긴 기둥의 발끝을 오른쪽으로 한 칸 흘려 펜이 빠져나가는 꼴로 했습니다.
-- 글자 사이 짙기 편차 15.5%에서 12.5%로
+- 인디자인에서 로마자, 숫자, 문장부호, 띄어쓰기가 한곳에 겹쳐 찍히던 잘못을 고쳤습니다. 글꼴 파일 안쪽에 글자 폭이 0으로 적혀 있던 탓이라, 실제 폭으로 채웠습니다.
+- 인디자인 글꼴 메뉴에 한글 이름이 뜨도록 했습니다.
+- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
+- 글자 모양과 가로 폭, 커닝은 1.000과 같습니다.
 
-폭비는 완성형 2,350자에서 잰 획 굵기의 5%와 95% 사이 비율이고, 짙기 편차는 글자마다 먹이 차지하는 넓이의 편차입니다. 둘 다 작을수록 고릅니다. 전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+전체 기록은 [FONTLOG](FONTLOG.txt)에 있습니다.
+
+## 1.000이나 그 앞 판을 받으셨다면
+
+인디자인을 끄고 앞 판의 파일을 새 파일로 바꿔 설치하면 겹침이 풀립니다. 이미 짜 둔 문서도 그대로 열리지만, 겹쳤던 글자가 벌어지는 만큼 줄이 길어지니 줄바꿈을 한번 살펴봐 주세요.
+
+맥에서 글꼴 이름이 계속 영문으로 보이면 인디자인을 끄고, 파인더의 '폴더로 이동'에서 `~/Library/Caches/Adobe InDesign`을 연 뒤 그 안의 `AdobeFnt_OSFonts.lst`를 찾아 지워 주세요. 지워도 인디자인이 켜지면서 새로 만드는 파일입니다.
 
 ## 견본
 
@@ -73,7 +80,7 @@ A pixel italic for Hangul, drawn on a grid that already leans one cell every two
 
 - All 11,172 modern Hangul syllables, Latin with European accents, Greek, figures, punctuation and symbols: 12,322 characters
 - Style: Italic
-- 1.000 comes after three rounds of revision since the first release (0.600), but so far it has been checked only in Chrome on macOS, not in print, InDesign, Illustrator or Windows.
+- 1.001 fixes Latin letters, figures, punctuation and spaces piling up on one spot in InDesign, and adds forms for vertical setting. Letterforms, widths and kerning are the same as 1.000. Checked in Chrome and InDesign 2027 on macOS, not in print, Illustrator, Photoshop or Windows.
 - Free for commercial use under the SIL Open Font License 1.1
 
 This font was made with AI. Claude was used for the drawing scripts, font production, checks, web page and this document. Han Haram set the direction, chose between versions and pointed out what to fix. No image-generation AI was used.

@@ -4,7 +4,7 @@ FONTLOG for 기운모꼴 (Kiunmo)
 두 줄에 한 칸씩 기운 픽셀 이탤릭
 A pixel italic for Hangul, drawn on a grid that already leans one cell every two rows instead of slanting an upright design.
 
-Version 1.000, 2026-12-21
+Version 1.001, 2026-12-25
 License: SIL Open Font License 1.1 (OFL.txt)
 
 AI
@@ -15,6 +15,14 @@ No image-generation AI was used.
 
 ChangeLog / 바뀐 내용
 ---------------------
+2026-12-25 (Version 1.001)
+- 인디자인에서 로마자, 숫자, 문장부호, 띄어쓰기가 한곳에 겹쳐 찍히던 잘못을 고쳤습니다. 글꼴 파일 안쪽에 글자 폭이 0으로 적혀 있던 탓이라, 실제 폭으로 채웠습니다.
+- 인디자인 글꼴 메뉴에 한글 이름이 뜨도록 했습니다.
+- 세로쓰기에 맞춰 괄호, 줄표, 말줄임표, 따옴표, 쉼표, 마침표를 따로 준비했습니다.
+- 글자 모양과 가로 폭, 커닝은 1.000과 같습니다.
+- 맥의 크롬 브라우저와 인디자인 2027에서 확인했습니다. 종이에 찍어 보거나 일러스트레이터, 포토샵, 윈도에서 써 보지는 못했습니다.
+  Latin letters, figures, punctuation and spaces no longer pile up in InDesign. Adds forms for vertical setting. Letterforms, widths and kerning are unchanged.
+
 2026-12-21 (Version 1.000)
 - 받침 없는 ㅗ, ㅛ, ㅡ의 보를 두 줄로 했고, 두꺼운 밑보를 ㅜ, ㅠ까지 넓혔습니다.
 - 긴 기둥의 발끝을 오른쪽으로 한 칸 흘려 펜이 빠져나가는 꼴로 했습니다.
